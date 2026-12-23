@@ -12,7 +12,7 @@ Welcome to GitHub! Here you'll find a collection of tools, scripts, and projects
 | [docker-ollama-openwebui-gpu](https://github.com/xGuatx/docker-ollama-openwebui-gpu) | Ollama with OpenWebUI and GPU acceleration |
 | [guatx-code](https://github.com/xGuatx/guatx-code) | Personal AI-powered CLI toolkit |
 | [python-langchain-rag-course](https://github.com/xGuatx/python-langchain-rag-course) | Python utility functions and LangChain RAG course materials |
-| [youtube-video-ai-analyzer](https://github.com/xGuatx/youtube-video-ai-analyzer) | AI-powered YouTube video analysis with local AI (Ollama, YOLO) |
+| [docker-youtube-video-ai-analyzer](https://github.com/xGuatx/docker-youtube-video-ai-analyzer) | AI-powered YouTube video analysis with local AI (Ollama, YOLO) |
 
 ### Docker & Self-Hosted Services
 
@@ -67,7 +67,7 @@ Welcome to GitHub! Here you'll find a collection of tools, scripts, and projects
 
 | Project | Description |
 |---------|-------------|
-| [pdf-image-extractor](https://github.com/xGuatx/pdf-image-extractor) | Extract images from PDF documents |
+| [docker-pdf-image-extractor](https://github.com/xGuatx/docker-pdf-image-extractor) | Extract images from PDF documents |
 | [python-csv-comparator](https://github.com/xGuatx/python-csv-comparator) | CSV file comparison and analysis tool |
 | [python-document-generators](https://github.com/xGuatx/python-document-generators) | Generate CVs, runbooks, and reports in PDF/DOCX |
 | [python-pptx-generator](https://github.com/xGuatx/python-pptx-generator) | PowerPoint presentation generator |
@@ -78,22 +78,21 @@ Welcome to GitHub! Here you'll find a collection of tools, scripts, and projects
 | Project | Description |
 |---------|-------------|
 | [c2-server-toolkit](https://github.com/xGuatx/c2-server-toolkit) | C2 infrastructure toolkit for authorized penetration testing |
-| [cloudflare-bypass-scraper](https://github.com/xGuatx/cloudflare-bypass-scraper) | Web scraper with Cloudflare bypass capabilities |
+| [docker-cloudflare-bypass-scraper](https://github.com/xGuatx/docker-cloudflare-bypass-scraper) | Web scraper with Cloudflare bypass capabilities |
 | [docker-gobuster-wordlists](https://github.com/xGuatx/docker-gobuster-wordlists) | Containerized Gobuster with wordlists for web enumeration |
 | [javascript-deobfuscator](https://github.com/xGuatx/javascript-deobfuscator) | JavaScript deobfuscation tool for malware analysis |
-| [malware-html-sandbox](https://github.com/xGuatx/malware-html-sandbox) | Isolated sandbox for analyzing malicious HTML/JS |
+| [docker-malware-html-sandbox](https://github.com/xGuatx/docker-malware-html-sandbox) | Isolated sandbox for analyzing malicious HTML/JS |
 | [security-ctf-tools](https://github.com/xGuatx/security-ctf-tools) | Collection of CTF and security testing tools |
-| [web-screenshot-capture](https://github.com/xGuatx/web-screenshot-capture) | URL screenshot capture service with Playwright |
 
 ### YouTube & Media Tools
 
 | Project | Description |
 |---------|-------------|
 | [spotify-data-tools](https://github.com/xGuatx/spotify-data-tools) | Tools for Spotify data extraction and playlist management |
-| [stream-tv](https://github.com/xGuatx/stream-tv) | Torrent streaming app with instant playback in browser |
+| [docker-stream-tv](https://github.com/xGuatx/docker-stream-tv) | Torrent streaming app with instant playback in browser |
 | [youtube-email-scraper](https://github.com/xGuatx/youtube-email-scraper) | Extract contact emails from YouTube channels |
-| [youtube-sync-multi-client](https://github.com/xGuatx/youtube-sync-multi-client) | Synchronized music playback across multiple clients |
-| [youtube-transcript-extractor](https://github.com/xGuatx/youtube-transcript-extractor) | Extract and download YouTube video transcripts |
+| [docker-youtube-sync-multi-client](https://github.com/xGuatx/docker-youtube-sync-multi-client) | Synchronized music playback across multiple clients |
+| [docker-youtube-transcript-extractor](https://github.com/xGuatx/docker-youtube-transcript-extractor) | Extract and download YouTube video transcripts |
 
 ---
 
