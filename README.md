@@ -78,7 +78,6 @@ Welcome to GitHub! Here you'll find a collection of tools, scripts, and projects
 | Project | Description |
 |---------|-------------|
 | [c2-server-toolkit](https://github.com/xGuatx/c2-server-toolkit) | C2 infrastructure toolkit for authorized penetration testing |
-| [docker-cloudflare-bypass-scraper](https://github.com/xGuatx/docker-cloudflare-bypass-scraper) | Web scraper with Cloudflare bypass capabilities |
 | [docker-gobuster-wordlists](https://github.com/xGuatx/docker-gobuster-wordlists) | Containerized Gobuster with wordlists for web enumeration |
 | [javascript-deobfuscator](https://github.com/xGuatx/javascript-deobfuscator) | JavaScript deobfuscation tool for malware analysis |
 | [docker-malware-html-sandbox](https://github.com/xGuatx/docker-malware-html-sandbox) | Isolated sandbox for analyzing malicious HTML/JS |
@@ -89,7 +88,6 @@ Welcome to GitHub! Here you'll find a collection of tools, scripts, and projects
 | Project | Description |
 |---------|-------------|
 | [spotify-data-tools](https://github.com/xGuatx/spotify-data-tools) | Tools for Spotify data extraction and playlist management |
-| [docker-stream-tv](https://github.com/xGuatx/docker-stream-tv) | Torrent streaming app with instant playback in browser |
 | [youtube-email-scraper](https://github.com/xGuatx/youtube-email-scraper) | Extract contact emails from YouTube channels |
 | [docker-youtube-sync-multi-client](https://github.com/xGuatx/docker-youtube-sync-multi-client) | Synchronized music playback across multiple clients |
 | [docker-youtube-transcript-extractor](https://github.com/xGuatx/docker-youtube-transcript-extractor) | Extract and download YouTube video transcripts |
