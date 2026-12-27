@@ -88,7 +88,6 @@ Welcome to GitHub! Here you'll find a collection of tools, scripts, and projects
 | Project | Description |
 |---------|-------------|
 | [spotify-data-tools](https://github.com/xGuatx/spotify-data-tools) | Tools for Spotify data extraction and playlist management |
-| [youtube-email-scraper](https://github.com/xGuatx/youtube-email-scraper) | Extract contact emails from YouTube channels |
 | [docker-youtube-sync-multi-client](https://github.com/xGuatx/docker-youtube-sync-multi-client) | Synchronized music playback across multiple clients |
 | [docker-youtube-transcript-extractor](https://github.com/xGuatx/docker-youtube-transcript-extractor) | Extract and download YouTube video transcripts |
 
